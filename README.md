@@ -42,7 +42,7 @@ This builds `~/Applications/TalkMode.app` and links the `talkmode` command into 
 
 ```
 $ talkmode status
-talk mode: ON  mic held: Jonathan’s AirPods  input rate: 24000 Hz
+talk mode: ON  mic held: User's AirPods  input rate: 24000 Hz
 ```
 
 State lives in `~/Library/Application Support/TalkMode/` (`desired`, `status.json`).
